@@ -1,0 +1,87 @@
+body{
+    background-color: rgb(46, 46, 84);
+    margin: auto;
+    /* width: 70%;  */
+}
+
+#title{
+    text-align: center;
+    font-size: 5rem;
+    color: azure;
+    text-shadow: 3px 0 rgb(213, 92, 100);
+}
+
+.set{
+    text-align: center;
+    display: inline-block;
+    width: 100%;
+}
+
+
+.w{
+background-image: url("images/tom1.png");
+}
+
+.a{
+background-image: url("images/tom2.png");
+
+}
+
+.s{
+background-image: url("images/tom3.png");
+
+}
+
+.d{
+background-image: url("images/tom4.png");
+
+}
+
+.j{
+background-image: url("images/snare.png");
+
+}
+
+.k{
+background-image: url("images/crash.png");
+
+}
+
+.l{
+background-image: url("images/kick.png");
+
+}
+
+
+
+
+
+button{
+    width: 150px;
+    height: 150px;
+    margin: 5px;
+    margin-top: 7%;
+    border: 5px solid rgb(60, 60, 110);
+    text-shadow: 3px 0 rgb(213, 92, 100);
+    font-size: 55px;
+    border-radius: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+
+footer{
+  margin-top: 10%;
+  color: #EEEEEE;
+  text-align: center;
+
+}
+
